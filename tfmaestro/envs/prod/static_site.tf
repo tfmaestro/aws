@@ -12,10 +12,9 @@ module "static_site" { # Zmieniono nazwę z "bucket" na bardziej opisową
 
 # MODUŁ 2: Nowy moduł do wgrywania obrazka
 module "image_bucket" {
-  source = "./modules/bucket_with_image"
+  source = "../../modules/bucket_with_image"
 
   bucket_name      = var.image_bucket_name
   image_key        = var.image_key
-  # ZMIANA: Przekazujemy teraz tylko nazwę pliku, a nie całą ścieżkę
   image_filename   = var.image_filename
 }
