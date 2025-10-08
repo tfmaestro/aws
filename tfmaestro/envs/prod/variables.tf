@@ -28,3 +28,8 @@ variable "image_filename" {
   description = "Nazwa pliku obrazka do wgrania."
   type        = string
 }
+
+variable "environment" {
+  description = "Type of environment"
+  type        = string
+}
